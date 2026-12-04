@@ -2,42 +2,35 @@
 <h3 align="center">Applied AI & Full Stack Engineer</h3>
 
 <p align="center">
-  I build AI agents and backend systems that run in production, not just in demos.<br/>
-  Based in <b>Abu Dhabi</b>, working across <b>Abu Dhabi and Dubai</b> · GST (UTC+4) · Available immediately
+  I build AI agents and the systems around them, and take them from prototype to production.
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/abdulrehman043"><img src="https://img.shields.io/badge/LinkedIn-abdulrehman043-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:rehmanabdul.ar786@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://scalerhire.com"><img src="https://img.shields.io/badge/ScalerHire-Live-111827?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://engineering.nikahforever.com"><img src="https://img.shields.io/badge/Tech%20Blog-Read-FF5722?style=for-the-badge&logo=hashnode&logoColor=white"/></a>
 </p>
 
 ---
 
-### 🇦🇪 For recruiters and founders in the UAE
+### 👨‍💻 What I do
 
-| If you are... | I can help you... |
-|---|---|
-| **Hiring an AI / GenAI Engineer** in Abu Dhabi or Dubai | Ship LLM agents, RAG and voice AI to production with evals, guardrails and monitoring |
-| **A founder** (Hub71, ADGM, Masdar City, Dubai startups) | Take an AI idea from prototype to a live product, end to end, as a founding or early engineer |
-| **An enterprise team** adopting agents | Connect agents to your real systems (CRM, Jira, databases) through MCP, safely, with approval gates and audit trails |
-| **Looking for a contract build** | Build an AI agent, voice bot or backend service on a fixed scope |
-
-📍 Abu Dhabi based · 🕐 Gulf Standard Time · ⚡ Immediate joiner · 💬 English
+- Build **LLM agents** that connect to real systems through **MCP**, with guardrails, evals and approval gates
+- Build **RAG and hybrid search** pipelines on pgvector and Elasticsearch, with reranking
+- Build **real-time voice AI**: turn detection, conversation memory and live tool calls
+- Design **backend systems and microservices** that scale, and ship the frontend that sits on top
+- Train **ML models** for recommendations, pricing and verification
 
 ---
 
-### 👨‍💻 About me
+### 🏆 What I've done
 
 - **4.5 years** of engineering, the last **3 years in production LLM and agent work**
-- Former **Engineering Manager at NikahForever**, leading **20 engineers** (backend, frontend, AI/ML, QA) while still coding daily
-- Built systems for a platform that grew from **500K to 4M+ users**, with **100K+ daily active users** and **30M+ API calls a day**
-- Founder and sole engineer of **[ScalerHire](https://scalerhire.com)**, an AI recruitment platform
+- Led **20 engineers** as Engineering Manager across backend, frontend, AI/ML and QA, while still coding daily
+- Built for a platform that grew from **500K to 4M+ users**, with **100K+ daily active users** and **30M+ API calls a day**
 
 ---
 
-### 🤖 AI agents I've shipped to production
+### 🤖 AI agents shipped to production
 
 | Agent | What it does | Result |
 |---|---|---|
@@ -55,22 +48,10 @@ After bringing AI coding agents into the team's workflow, releases went from **3
 
 - 🏗️ Broke a PHP monolith into **Node.js / TypeScript microservices** and **FastAPI** services with zero downtime CI/CD. Users grew **500K → 4M+** while servers shrank **16 cores → 4**
 - 📸 Took selfie verification from AWS Face Liveness to OpenAI Vision to an in-house model. Cost per check **$1 to $2 → $0.0005**
-- 💸 Cut the CloudFront CDN bill by **90%** with a single EC2 instance ([read the post](https://engineering.nikahforever.com/posts/we-cut-our-cloudfront-bill-by-90-percent-with-one-ec2-instance))
+- 💸 Cut the CDN bill by **90%** with a single EC2 instance
 - 🎯 TensorFlow recommendation and pricing models: **+80%** profile views, **+12%** average order value
 - 💳 Payments: 3DS 2.0, card tokenisation, gateway routing. BIN-based currency selection raised cross-border card success by **50%**
 - 📈 Helped lift visitor to paid conversion from **4% to 17%** through pricing and plan experiments
-
----
-
-### 🚀 Featured projects
-
-**[ScalerHire](https://scalerhire.com)** · AI recruitment platform, built solo
-> Conversational hiring agent with LLM screening and AI voice interviews. Next.js, TypeScript, Node.js, Prisma, OpenAI.
-> **12K+ interviews** run · **30+ roles** closed · time to hire down **about 70%**
-> Screening bot also rebuilt on **Kore.ai** as a multi-agent system (supervisor, screening, knowledge and scheduling agents) with human escalation.
-
-**[humanforge](https://github.com/abdulrehman043/humanforge)** · open-source npm package
-> My open-source work. Stars and contributions welcome ⭐
 
 ---
 
@@ -124,14 +105,6 @@ After bringing AI coding agents into the team's workflow, releases went from **3
 
 ### 🤝 Let's talk
 
-Building with AI in **Abu Dhabi or Dubai**? Hiring for **AI Engineer, GenAI Engineer, Founding Engineer or Backend** roles? Need an agent built on contract?
+Working on AI agents, voice AI or backend systems at scale? I'm happy to chat.
 
 📩 **[rehmanabdul.ar786@gmail.com](mailto:rehmanabdul.ar786@gmail.com)** · 💼 **[LinkedIn](https://linkedin.com/in/abdulrehman043)**
-
-I'm always happy to grab a karak chai ☕ in Abu Dhabi and talk AI.
-
-<!--
-SEO keywords: AI Engineer Abu Dhabi, GenAI Engineer UAE, LLM Engineer Dubai, Agentic AI Engineer UAE,
-Backend Engineer Abu Dhabi, Full Stack Engineer Abu Dhabi, Applied AI Engineer UAE, Founding Engineer UAE, Voice AI Engineer, RAG Engineer, MCP, LangGraph,
-Python FastAPI Node.js developer Abu Dhabi, Hub71, ADGM, Masdar City, GCC, Middle East
--->
