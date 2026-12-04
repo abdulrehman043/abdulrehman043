@@ -94,15 +94,6 @@ After bringing AI coding agents into the team's workflow, releases went from **3
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=abdulrehman043&show_icons=true&hide_border=true&theme=default"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulrehman043&layout=compact&hide_border=true&theme=default"/>
-</p>
-
----
-
 ### 🤝 Let's talk
 
 Working on AI agents, voice AI or backend systems at scale? I'm happy to chat.
