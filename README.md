@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Abdul Rehman 👋</h1>
-<h3 align="center">Applied AI & Full Stack Engineer · Abu Dhabi, UAE 🇦🇪</h3>
+<h3 align="center">Applied AI & Full Stack Engineer</h3>
 
 <p align="center">
   I build AI agents and backend systems that run in production, not just in demos.<br/>
